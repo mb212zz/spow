@@ -12,7 +12,7 @@ Spow est un logiciel de macros pour Windows qui permet d'enregistrer et de repro
 
 ## Installation
 
-Lancez 'spow_setup.exe' puis profitez.
+Télechargez 'spow_setup.exe' puis lancez-le, et c'est tout.
 
 ## Raccourcis clavier
 
