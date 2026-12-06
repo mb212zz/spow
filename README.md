@@ -1,2 +1,2 @@
 # spow
-Logiciel de macros souris et clavier.
+Logiciel de macros souris et clavier (bêta).
