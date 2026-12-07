@@ -18,7 +18,7 @@ Télechargez 'spow_setup.exe' puis lancez-le, et c'est tout.
 
 F8  Démarrer ou terminer un enregistrement |
 F9  Lancer ou arrêter une macro |
-F10  Arrêter immédiatement une macro |
+F10  Arrêter la macro |
 
 ## À propos
 
